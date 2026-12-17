@@ -1,0 +1,22 @@
+{
+    "name": "ajtacka-minecraft",
+    "version": "1.0.0",
+    "description": "Tutoriály k mapám Ajťácká detektivka pro Minecraft Education",
+    "dependencies": {
+        "core": "*",
+        "builder": "*"
+    },
+    "files": [
+        "README.md",
+        "main.ts",
+        "tutorials/01-benova-skola.md"
+    ],
+    "targetVersions": {
+        "target": "1.6.8",
+        "targetId": "minecraft"
+    },
+    "supportedTargets": [
+        "minecraft"
+    ],
+    "preferredEditor": "tsprj"
+}
