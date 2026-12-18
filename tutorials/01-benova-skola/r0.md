@@ -59,6 +59,6 @@ Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám 
 
 Agent stojí na zlaté desce nebo hned vedle ní. Ben to pozná sám a otevře dveře.
 
-Agent se spletl? Klikni na postavu „Obnovit úkol“ u vchodu. Agent se vrátí na světle modré dlaždici vedle Bena.
+Agent se spletl? Promluv si s postavou (Ben) a vyber „Obnovit úkol“. Agent se vrátí na světle modré dlaždici vedle Bena.
 
 Dveře zůstaly zavřené? Promluv si s postavou (Ben) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.

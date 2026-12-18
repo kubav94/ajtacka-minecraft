@@ -100,6 +100,6 @@ Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám 
 
 Zlaté dlaždice zmizely, železné zůstaly.
 
-Agent se spletl? Klikni na postavu „Obnovit úkol“ u vchodu. Agent se vrátí na světle modré dlaždici u vchodu.
+Agent se spletl? Promluv si s postavou (Ben) a vyber „Obnovit úkol“. Agent se vrátí na světle modré dlaždici u vchodu.
 
 Dveře zůstaly zavřené? Promluv si s postavou (Ben) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.
