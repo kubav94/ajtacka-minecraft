@@ -1,6 +1,6 @@
 {
     "name": "ajtacka-minecraft",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "description": "Tutoriály k mapám Ajťácká detektivka pro Minecraft Education",
     "dependencies": {
         "core": "*",
