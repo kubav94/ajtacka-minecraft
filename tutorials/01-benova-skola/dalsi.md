@@ -1,4 +1,3 @@
-### @flyoutOnly true
 ### @explicitHints true
 ### @diffs false
 ### @hideIteration true
