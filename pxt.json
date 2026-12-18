@@ -1,6 +1,6 @@
 {
     "name": "ajtacka-minecraft",
-    "version": "1.0.16",
+    "version": "1.0.17",
     "description": "Tutoriály k mapám Ajťácká detektivka pro Minecraft Education",
     "dependencies": {
         "core": "*",
@@ -23,7 +23,30 @@
         "tutorials/02-ukradene-porsche/r0.md",
         "tutorials/02-ukradene-porsche/r1.md",
         "tutorials/02-ukradene-porsche/r2.md",
-        "tutorials/02-ukradene-porsche/uvod.md"
+        "tutorials/02-ukradene-porsche/uvod.md",
+        "tutorials/03-agentova-akademie/dalsi.md",
+        "tutorials/03-agentova-akademie/konec.md",
+        "tutorials/03-agentova-akademie/r0.md",
+        "tutorials/03-agentova-akademie/r1.md",
+        "tutorials/03-agentova-akademie/r10.md",
+        "tutorials/03-agentova-akademie/r11.md",
+        "tutorials/03-agentova-akademie/r12.md",
+        "tutorials/03-agentova-akademie/r13.md",
+        "tutorials/03-agentova-akademie/r14.md",
+        "tutorials/03-agentova-akademie/r15.md",
+        "tutorials/03-agentova-akademie/r16.md",
+        "tutorials/03-agentova-akademie/r17.md",
+        "tutorials/03-agentova-akademie/r18.md",
+        "tutorials/03-agentova-akademie/r19.md",
+        "tutorials/03-agentova-akademie/r2.md",
+        "tutorials/03-agentova-akademie/r3.md",
+        "tutorials/03-agentova-akademie/r4.md",
+        "tutorials/03-agentova-akademie/r5.md",
+        "tutorials/03-agentova-akademie/r6.md",
+        "tutorials/03-agentova-akademie/r7.md",
+        "tutorials/03-agentova-akademie/r8.md",
+        "tutorials/03-agentova-akademie/r9.md",
+        "tutorials/03-agentova-akademie/uvod.md"
     ],
     "supportedTargets": [
         "minecraft"
