@@ -1,0 +1,60 @@
+### @explicitHints true
+### @diffs true
+### @hideIteration true
+
+# Lekce 1: Přivolej Agenta
+
+```template
+//
+```
+
+```ghost
+player.onChat("pojd", function () {
+    agent.teleportToPlayer()
+})
+```
+
+## Lekce 1: Přivolej Agenta @showdialog
+
+**Ben:** Ahoj! Já jsem Ben. Sofie podepsala smlouvu: sedm lekcí programování. Lekce 1: Agent. To je malý robot, který dělá přesně to, co mu napíšeš do programu. Nic víc, nic míň.
+
+Stiskni C: otevře se Code Builder s návodem k téhle lekci. Napiš program, který na chatový příkaz „pojd“ přivolá Agenta k tobě. Pak si stoupni na zlatou desku vpravo, otevři chat (T) a napiš: pojd
+
+## Krok 1 z 2
+
+Z kategorie Hráč přetáhni blok „když je v chatu příkaz“. Do okénka napiš pojd (bez háčků a mezer).
+
+```blocks
+player.onChat("pojd", function () {
+})
+```
+
+## Krok 2 z 2
+
+Z kategorie Agent vlož dovnitř blok „agente teleportuj se k hráči“.
+
+```blocks
+player.onChat("pojd", function () {
+    agent.teleportToPlayer()
+})
+```
+
+## Celý program @resetDiff
+
+Takhle vypadá celý program. Porovnej ho se svým, pak klikni na zelené tlačítko ▶ vpravo dole.
+
+```blocks
+player.onChat("pojd", function () {
+    agent.teleportToPlayer()
+})
+```
+
+## Vyzkoušej to ve světě
+
+Zavři Code Builder (Esc) a napiš do chatu **pojd**.
+
+Agent stojí na zlaté desce nebo hned vedle ní. Ben to pozná sám a otevře dveře.
+
+Agent se spletl? Promluv si s postavou (Ben) a vyber „Připrav úkol znovu“. Agent se vrátí na světle modré dlaždici vedle Bena.
+
+Dveře zůstaly zavřené? Promluv si s postavou (Ben) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.
