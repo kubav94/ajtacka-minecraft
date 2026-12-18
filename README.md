@@ -11,3 +11,9 @@ Krokové tutoriály pro Code Builder (MakeCode) k únikovým mapám Ajťácké a
 - 01-benova-skola/r4: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/01-benova-skola/r4
 - 01-benova-skola/r5: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/01-benova-skola/r5
 - 01-benova-skola/uvod: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/01-benova-skola/uvod
+- 02-ukradene-porsche/dalsi: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/02-ukradene-porsche/dalsi
+- 02-ukradene-porsche/konec: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/02-ukradene-porsche/konec
+- 02-ukradene-porsche/r0: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/02-ukradene-porsche/r0
+- 02-ukradene-porsche/r1: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/02-ukradene-porsche/r1
+- 02-ukradene-porsche/r2: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/02-ukradene-porsche/r2
+- 02-ukradene-porsche/uvod: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/02-ukradene-porsche/uvod

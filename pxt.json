@@ -1,6 +1,6 @@
 {
     "name": "ajtacka-minecraft",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "description": "Tutoriály k mapám Ajťácká detektivka pro Minecraft Education",
     "dependencies": {
         "core": "*",
@@ -17,7 +17,13 @@
         "tutorials/01-benova-skola/r4.md",
         "tutorials/01-benova-skola/r5.md",
         "tutorials/01-benova-skola/dalsi.md",
-        "tutorials/01-benova-skola/konec.md"
+        "tutorials/01-benova-skola/konec.md",
+        "tutorials/02-ukradene-porsche/uvod.md",
+        "tutorials/02-ukradene-porsche/r0.md",
+        "tutorials/02-ukradene-porsche/r1.md",
+        "tutorials/02-ukradene-porsche/r2.md",
+        "tutorials/02-ukradene-porsche/dalsi.md",
+        "tutorials/02-ukradene-porsche/konec.md"
     ],
     "supportedTargets": [
         "minecraft"
