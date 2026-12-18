@@ -92,10 +92,14 @@ player.onChat("hledej", function () {
 
 ## Vyzkoušej to ve světě
 
-Zavři Code Builder (Esc) a napiš do chatu **hledej**.
+1. Klikni na zelené ▶ vpravo dole.
+2. Zavři Code Builder (Esc).
+3. Napiš do chatu **hledej**.
+
+Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám řekne, co nesedí.
 
 Zlaté dlaždice zmizely, železné zůstaly.
 
-Agent se spletl? Promluv si s postavou (Ben) a vyber „Připrav úkol znovu“. Agent se vrátí na světle modré dlaždici u vchodu.
+Agent se spletl? Klikni na postavu „Obnovit úkol“ u vchodu. Agent se vrátí na světle modré dlaždici u vchodu.
 
 Dveře zůstaly zavřené? Promluv si s postavou (Ben) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.

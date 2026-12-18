@@ -51,10 +51,14 @@ player.onChat("pojd", function () {
 
 ## Vyzkoušej to ve světě
 
-Zavři Code Builder (Esc) a napiš do chatu **pojd**.
+1. Klikni na zelené ▶ vpravo dole.
+2. Zavři Code Builder (Esc).
+3. Napiš do chatu **pojd**.
+
+Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám řekne, co nesedí.
 
 Agent stojí na zlaté desce nebo hned vedle ní. Ben to pozná sám a otevře dveře.
 
-Agent se spletl? Promluv si s postavou (Ben) a vyber „Připrav úkol znovu“. Agent se vrátí na světle modré dlaždici vedle Bena.
+Agent se spletl? Klikni na postavu „Obnovit úkol“ u vchodu. Agent se vrátí na světle modré dlaždici vedle Bena.
 
 Dveře zůstaly zavřené? Promluv si s postavou (Ben) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.
