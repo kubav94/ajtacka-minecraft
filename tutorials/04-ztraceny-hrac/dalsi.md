@@ -1,4 +1,3 @@
-### @explicitHints true
 ### @diffs true
 ### @hideIteration true
 
@@ -30,9 +29,20 @@ player.onChat("signal", function () {
 
 Domluvili jsme si signál: věž z pater modrá, bílá, modrá, bílá, modrá, bílá a nahoře Mořská lucerna. Pak ohňostroj a nápis pro všechny. Chatový příkaz: signal
 
-## Krok 1 z 4
+## Krok 1 z 9
 
-Vytvoř funkci patro se dvěma parametry: vyska a blok. Uvnitř „vyplň blok ze svět 150 vyska -1 do svět 152 vyska 1“.
+Kategorie **Funkce**: „Vytvořit funkci…“ **patro** se dvěma parametry typu **Číslo**: **vyska** a **blok** (bloky jsou v MakeCode čísla).
+
+Jak má program po tomhle kroku vypadat, ukazuje nápověda pod textem (žárovka 💡). Nově přidaný blok je zvýrazněný.
+
+```blocks
+function patro (vyska: number, blok: number) {
+}
+```
+
+## Krok 2 z 9
+
+Do funkce „vyplň“: jako blok vlož parametr **blok**, pozice **svět 150 vyska -1** a **svět 152 vyska 1**.
 
 ```blocks
 function patro (vyska: number, blok: number) {
@@ -40,9 +50,22 @@ function patro (vyska: number, blok: number) {
 }
 ```
 
-## Krok 2 z 4
+## Krok 3 z 9
 
-Vlož „když je v chatu příkaz signal“. Nastav barvy na pole: modrý, bílý, modrý, bílý, modrý, bílý beton a Mořská lucerna. Nastav i na 0.
+„když je v chatu příkaz“ **signal**. Vytvoř proměnnou **barvy** a nastav ji na pole (kategorie **Pole**): modrý, bílý, modrý, bílý, modrý, bílý beton a **Mořská lucerna**.
+
+```blocks
+function patro (vyska: number, blok: number) {
+    blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
+}
+player.onChat("signal", function () {
+    let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
+})
+```
+
+## Krok 4 z 9
+
+Vytvoř proměnnou **i** a „nastav i na **0**“.
 
 ```blocks
 function patro (vyska: number, blok: number) {
@@ -54,9 +77,42 @@ player.onChat("signal", function () {
 })
 ```
 
-## Krok 3 z 4
+## Krok 5 z 9
 
-Přidej „dokud i < délka barvy“. Dovnitř zavolej patro(-60 + i, barvy na pozici i) a „změň i o 1“.
+Kategorie **Smyčky**: „dokud“. Podmínka z Logiky „0 < 0“: vlevo **i**, vpravo **délka pole barvy** (kategorie Pole).
+
+```blocks
+function patro (vyska: number, blok: number) {
+    blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
+}
+player.onChat("signal", function () {
+    let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
+    let i = 0
+    while (i < barvy.length) {
+    }
+})
+```
+
+## Krok 6 z 9
+
+Do cyklu „zavolej patro“: vyska = **-60 + i** (Matematika), blok = **barvy získej hodnotu na i** (kategorie Pole).
+
+```blocks
+function patro (vyska: number, blok: number) {
+    blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
+}
+player.onChat("signal", function () {
+    let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
+    let i = 0
+    while (i < barvy.length) {
+        patro(-60 + i, barvy[i])
+    }
+})
+```
+
+## Krok 7 z 9
+
+Pod to (pořád v cyklu) **změň i o 1**. Bez toho by cyklus nikdy neskončil.
 
 ```blocks
 function patro (vyska: number, blok: number) {
@@ -72,9 +128,28 @@ player.onChat("signal", function () {
 })
 ```
 
-## Krok 4 z 4
+## Krok 8 z 9
 
-Za cyklus dej dvakrát „vykonej“: summon fireworks_rocket 151 -52 0 a title @a title Signál odeslán.
+Pod cyklus (ne do něj) z kategorie **Hráč** **vykonej**: **summon fireworks_rocket 151 -52 0**.
+
+```blocks
+function patro (vyska: number, blok: number) {
+    blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
+}
+player.onChat("signal", function () {
+    let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
+    let i = 0
+    while (i < barvy.length) {
+        patro(-60 + i, barvy[i])
+        i += 1
+    }
+    player.execute("summon fireworks_rocket 151 -52 0")
+})
+```
+
+## Krok 9 z 9
+
+Druhé **vykonej**: **title @a title Signál odeslán**. Policie uvidí signál.
 
 ```blocks
 function patro (vyska: number, blok: number) {
@@ -92,9 +167,9 @@ player.onChat("signal", function () {
 })
 ```
 
-## Celý program @resetDiff
+## Celý program @showdialog
 
-Takhle vypadá celý program. Porovnej ho se svým, pak klikni na zelené tlačítko ▶ vpravo dole.
+Takhle vypadá hotový program. Porovnej ho se svým. Pak klikni na zelené tlačítko ▶ vpravo dole.
 
 ```blocks
 function patro (vyska: number, blok: number) {
