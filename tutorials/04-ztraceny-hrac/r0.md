@@ -35,7 +35,7 @@ player.onChat("tabule", function () {
 
 ## Krok 2 z 8 @showdialog
 
-Kategorie **Proměnné**: klikni na „Vytvořit proměnnou…“ a pojmenuj ji **prezdivka**. Blok „nastav prezdivka na 0“ vlož do bloku chatu.
+Proměnná je pojmenovaná krabička na údaj. Otevři kategorii **Proměnné** (červená) a klikni na tlačítko **Vytvořit proměnnou…**. Do okna napiš **prezdivka** a klikni na **OK**. V kategorii se objeví nové bloky: přetáhni „nastav prezdivka na 0“ dovnitř bloku chatu.
 
 ```blocks
 player.onChat("tabule", function () {
@@ -45,7 +45,7 @@ player.onChat("tabule", function () {
 
 ## Krok 3 z 8 @showdialog
 
-Kategorie **Text**: vezmi prázdný textový blok „“ a vlož ho místo nuly. Napiš do něj **FOX** (velkými písmeny).
+Teď do krabičky vložíme text. Klikni na **Pokročilé** (dole v panelu) a pak na kategorii **Text**. Přetáhni první blok, prázdné bílé okénko s uvozovkami „ " " “, a pusť ho na nulu v bloku „nastav prezdivka na 0“. Klikni do okénka a napiš **FOX** (velkými písmeny).
 
 ```blocks
 player.onChat("tabule", function () {
@@ -55,7 +55,7 @@ player.onChat("tabule", function () {
 
 ## Krok 4 z 8 @showdialog
 
-Vytvoř druhou proměnnou **cislo**. Blok „nastav cislo na 0“ dej pod první a nulu přepiš na **94**.
+Druhá krabička na číslo: v **Proměnné** znovu klikni na **Vytvořit proměnnou…**, napiš **cislo** a **OK**. Přetáhni „nastav cislo na 0“ pod první blok „nastav“ (když v roletce stojí jiné jméno, vyber v ní **cislo**). Klikni na nulu a přepiš ji na **94**. Číslo nepotřebuje uvozovky.
 
 ```blocks
 player.onChat("tabule", function () {
