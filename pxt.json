@@ -1,6 +1,6 @@
 {
     "name": "ajtacka-minecraft",
-    "version": "1.0.47",
+    "version": "1.0.49",
     "description": "Tutoriály k mapám Ajťácká detektivka pro Minecraft Education",
     "dependencies": {
         "core": "*",
@@ -293,9 +293,12 @@
         "tutorials/05-poustni-liska/konec-f56e4682.md",
         "tutorials/05-poustni-liska/konec.md",
         "tutorials/05-poustni-liska/r0-0493cda2.md",
+        "tutorials/05-poustni-liska/r0-92948548.md",
         "tutorials/05-poustni-liska/r0-d06ef306.md",
+        "tutorials/05-poustni-liska/r0-js-76214275.md",
         "tutorials/05-poustni-liska/r0-js-9620e68e.md",
         "tutorials/05-poustni-liska/r0-py-9ccde2fb.md",
+        "tutorials/05-poustni-liska/r0-py-fb2d7447.md",
         "tutorials/05-poustni-liska/r0.md",
         "tutorials/05-poustni-liska/r1-7f226947.md",
         "tutorials/05-poustni-liska/r1-cc2cf182.md",
@@ -342,6 +345,7 @@
         "tutorials/05-poustni-liska/r9.md",
         "tutorials/05-poustni-liska/uvod-0493cda2.md",
         "tutorials/05-poustni-liska/uvod-8cab5c4c.md",
+        "tutorials/05-poustni-liska/uvod-92948548.md",
         "tutorials/05-poustni-liska/uvod-d06ef306.md",
         "tutorials/05-poustni-liska/uvod.md",
         "tutorials/06-americka-mise/dalsi-fd452ada.md",

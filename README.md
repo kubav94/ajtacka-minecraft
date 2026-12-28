@@ -286,9 +286,12 @@ Krokové tutoriály pro Code Builder (MakeCode) k únikovým mapám Ajťácké a
 - 05-poustni-liska/konec-f56e4682: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/konec-f56e4682
 - 05-poustni-liska/konec: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/konec
 - 05-poustni-liska/r0-0493cda2: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r0-0493cda2
+- 05-poustni-liska/r0-92948548: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r0-92948548
 - 05-poustni-liska/r0-d06ef306: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r0-d06ef306
+- 05-poustni-liska/r0-js-76214275: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r0-js-76214275
 - 05-poustni-liska/r0-js-9620e68e: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r0-js-9620e68e
 - 05-poustni-liska/r0-py-9ccde2fb: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r0-py-9ccde2fb
+- 05-poustni-liska/r0-py-fb2d7447: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r0-py-fb2d7447
 - 05-poustni-liska/r0: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r0
 - 05-poustni-liska/r1-7f226947: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r1-7f226947
 - 05-poustni-liska/r1-cc2cf182: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r1-cc2cf182
@@ -335,6 +338,7 @@ Krokové tutoriály pro Code Builder (MakeCode) k únikovým mapám Ajťácké a
 - 05-poustni-liska/r9: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/r9
 - 05-poustni-liska/uvod-0493cda2: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/uvod-0493cda2
 - 05-poustni-liska/uvod-8cab5c4c: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/uvod-8cab5c4c
+- 05-poustni-liska/uvod-92948548: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/uvod-92948548
 - 05-poustni-liska/uvod-d06ef306: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/uvod-d06ef306
 - 05-poustni-liska/uvod: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/05-poustni-liska/uvod
 - 06-americka-mise/dalsi-fd452ada: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/06-americka-mise/dalsi-fd452ada
