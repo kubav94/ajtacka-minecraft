@@ -159,7 +159,7 @@ player.onChat("zkouska", function () {
 
 Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám řekne, co nesedí.
 
-Trať je hotová a na konci stojí věž o výšce 3.
+Trať je hotová a na konci stojí věž o výšce 3. Staví se v růžovém rámečku na zemi.
 
 Agent se spletl? Promluv si s postavou (Valerian Drake) a vyber „Obnovit úkol“. Agent se vrátí na světle modré dlaždici.
 

@@ -92,7 +92,7 @@ player.onChat("pyramida", function () {
 
 ## Krok 6 z 6
 
-Pod cyklus (ne do něj) dej z kategorie **Bloky** „umísti“: **Zlatý blok** na **svět 9 -55 0**. To je špička. Před spuštěním odejdi z písku na trávu.
+Pod cyklus (ne do něj) dej z kategorie **Bloky** „umísti“: **Zlatý blok**. Pozici s vlnovkami **~** vyměň za blok **svět** z kategorie **Pozice** a napiš **9 -55 0**. To je špička. Před spuštěním odejdi z písku na trávu.
 
 Obrázek programu: žárovka 💡
 
@@ -126,6 +126,6 @@ player.onChat("pyramida", function () {
 
 Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám řekne, co nesedí.
 
-Na písku stojí pyramida z pěti pater a na špičce svítí zlatý blok.
+Na písku stojí pyramida z pěti pater a na špičce svítí zlatý blok. Staví se v růžovém rámečku na zemi.
 
 Dveře zůstaly zavřené? Promluv si s postavou (Sofie) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.

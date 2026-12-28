@@ -219,6 +219,6 @@ player.onChat("signal", function () {
 
 Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám řekne, co nesedí.
 
-Stojí věž modrá, bílá, modrá, bílá, modrá, bílá s Mořskou lucernou nahoře a nad ní vybuchne ohňostroj.
+Stojí věž modrá, bílá, modrá, bílá, modrá, bílá s Mořskou lucernou nahoře a nad ní vybuchne ohňostroj. Staví se v růžovém rámečku na zemi.
 
 Dveře zůstaly zavřené? Promluv si s postavou (Valerian Drake) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.

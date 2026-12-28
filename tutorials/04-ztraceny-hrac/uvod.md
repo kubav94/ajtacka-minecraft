@@ -150,6 +150,6 @@ player.onChat("tabule", function () {
 
 Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám řekne, co nesedí.
 
-Nad černou čárou stojí velký zlatý nápis FOX a pod ním 94.
+Nad černou čárou stojí velký zlatý nápis FOX a pod ním 94. Staví se v růžovém rámečku na zemi.
 
 Dveře zůstaly zavřené? Promluv si s postavou (Valerian Drake) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.

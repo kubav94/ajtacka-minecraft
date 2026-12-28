@@ -102,7 +102,7 @@ player.onChat("majaky", function () {
 
 Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám řekne, co nesedí.
 
-Na všech třech modrých dlaždicích stojí sloupec ze tří bloků.
+Na všech třech modrých dlaždicích stojí sloupec ze tří bloků. Staví se v růžovém rámečku na zemi.
 
 Agent se spletl? Promluv si s postavou (Ben) a vyber „Obnovit úkol“. Agent se vrátí na světle modré dlaždici u vchodu.
 

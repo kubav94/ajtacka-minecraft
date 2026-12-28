@@ -211,6 +211,6 @@ player.onChat("past", function () {
 
 Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám řekne, co nesedí.
 
-Stojí světelná pyramida ze sedmi sloupů, na každém svítí lucerna, vybuchl ohňostroj a v inventáři máš hodiny.
+Stojí světelná pyramida ze sedmi sloupů, na každém svítí lucerna, vybuchl ohňostroj a v inventáři máš hodiny. Staví se v růžovém rámečku na zemi.
 
 Dveře zůstaly zavřené? Promluv si s postavou (Valerian Drake) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.
