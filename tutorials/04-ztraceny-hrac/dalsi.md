@@ -8,12 +8,13 @@
 ```
 
 ```ghost
+let i = 0
 function patro (vyska: number, blok: number) {
     blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
 }
 player.onChat("signal", function () {
     let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
-    let i = 0
+    i = 0
     while (i < barvy.length) {
         patro(-60 + i, barvy[i])
         i += 1
@@ -54,7 +55,7 @@ function patro (vyska: number, blok: number) {
 
 ## Krok 3 z 9
 
-„když je v chatu příkaz“ **signal**. Vytvoř proměnnou **barvy** a nastav ji na pole (kategorie **Pole**): modrý, bílý, modrý, bílý, modrý, bílý beton a **Mořská lucerna**.
+„když je v chatu příkaz“ **signal**. Vytvoř proměnnou **barvy** a nastav ji na pole (kategorie **Seznamy**): modrý, bílý, modrý, bílý, modrý, bílý beton a **Mořská lucerna**.
 
 Obrázek programu: žárovka 💡
 
@@ -74,28 +75,30 @@ Vytvoř proměnnou **i** a „nastav i na **0**“.
 Obrázek programu: žárovka 💡
 
 ```blocks
+let i = 0
 function patro (vyska: number, blok: number) {
     blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
 }
 player.onChat("signal", function () {
     let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
-    let i = 0
+    i = 0
 })
 ```
 
 ## Krok 5 z 9
 
-Kategorie **Smyčky**: „dokud“. Podmínka z Logiky „0 < 0“: vlevo **i**, vpravo **délka pole barvy** (kategorie Pole).
+Kategorie **Smyčky**: „dokud“. Podmínka z Logiky „0 < 0“: vlevo **i**, vpravo **délka seznamu barvy** (kategorie Seznamy).
 
 Obrázek programu: žárovka 💡
 
 ```blocks
+let i = 0
 function patro (vyska: number, blok: number) {
     blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
 }
 player.onChat("signal", function () {
     let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
-    let i = 0
+    i = 0
     while (i < barvy.length) {
     }
 })
@@ -103,17 +106,18 @@ player.onChat("signal", function () {
 
 ## Krok 6 z 9
 
-Do cyklu „zavolej patro“: vyska = **-60 + i** (Matematika), blok = **barvy získej hodnotu na i** (kategorie Pole).
+Do cyklu „vykonej patro“: vyska = **-60 + i** (Matematika), blok = **barvy prvek i** (kategorie Seznamy).
 
 Obrázek programu: žárovka 💡
 
 ```blocks
+let i = 0
 function patro (vyska: number, blok: number) {
     blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
 }
 player.onChat("signal", function () {
     let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
-    let i = 0
+    i = 0
     while (i < barvy.length) {
         patro(-60 + i, barvy[i])
     }
@@ -127,12 +131,13 @@ Pod to (pořád v cyklu) **změň i o 1**. Bez toho by cyklus nikdy neskončil.
 Obrázek programu: žárovka 💡
 
 ```blocks
+let i = 0
 function patro (vyska: number, blok: number) {
     blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
 }
 player.onChat("signal", function () {
     let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
-    let i = 0
+    i = 0
     while (i < barvy.length) {
         patro(-60 + i, barvy[i])
         i += 1
@@ -147,12 +152,13 @@ Pod cyklus (ne do něj) z kategorie **Hráč** **vykonej**: **summon fireworks_r
 Obrázek programu: žárovka 💡
 
 ```blocks
+let i = 0
 function patro (vyska: number, blok: number) {
     blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
 }
 player.onChat("signal", function () {
     let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
-    let i = 0
+    i = 0
     while (i < barvy.length) {
         patro(-60 + i, barvy[i])
         i += 1
@@ -168,12 +174,13 @@ Druhé **vykonej**: **title @a title Signál odeslán**. Policie uvidí signál.
 Obrázek programu: žárovka 💡
 
 ```blocks
+let i = 0
 function patro (vyska: number, blok: number) {
     blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
 }
 player.onChat("signal", function () {
     let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
-    let i = 0
+    i = 0
     while (i < barvy.length) {
         patro(-60 + i, barvy[i])
         i += 1
@@ -188,12 +195,13 @@ player.onChat("signal", function () {
 Klikni na žárovku 💡: takhle vypadá hotový program. Porovnej ho se svým a pak klikni na **Další**.
 
 ```blocks
+let i = 0
 function patro (vyska: number, blok: number) {
     blocks.fill(blok, world(150, vyska, -1), world(152, vyska, 1), FillOperation.Replace)
 }
 player.onChat("signal", function () {
     let barvy = [BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, BLUE_CONCRETE, WHITE_CONCRETE, SEA_LANTERN]
-    let i = 0
+    i = 0
     while (i < barvy.length) {
         patro(-60 + i, barvy[i])
         i += 1

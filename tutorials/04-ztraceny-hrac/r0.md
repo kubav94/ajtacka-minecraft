@@ -11,8 +11,8 @@
 player.onChat("tabule", function () {
     let prezdivka = "FOX"
     let cislo = 94
-    blocks.print(prezdivka, GOLD_BLOCK, world(11, -53, -7), SOUTH)
-    blocks.print("" + cislo, GOLD_BLOCK, world(11, -59, -7), SOUTH)
+    blocks.print(prezdivka, GOLD_BLOCK, world(11, -54, -7), SOUTH)
+    blocks.print("" + cislo, GOLD_BLOCK, world(11, -60, -7), SOUTH)
 })
 ```
 
@@ -40,8 +40,9 @@ Proměnná je pojmenovaná krabička na údaj. Otevři kategorii **Proměnné** 
 Obrázek programu: žárovka 💡
 
 ```blocks
+let prezdivka = 0
 player.onChat("tabule", function () {
-    let prezdivka = 0
+    prezdivka = 0
 })
 ```
 
@@ -86,7 +87,7 @@ player.onChat("tabule", function () {
 
 ## Krok 6 z 8
 
-Okénko „na“ obsahuje „~0 ~0 ~0“. Vyměň ho za blok **svět 0 0 0** z kategorie **Pozice** a čísla přepiš na **11 -53 -7**. Poslední roletku nech na **jih**.
+Okénko „na“ obsahuje „~0 ~0 ~0“. Vyměň ho za blok **svět 0 0 0** z kategorie **Pozice** a čísla přepiš na **11 -54 -7**. Poslední roletku nech na **jih**.
 
 Obrázek programu: žárovka 💡
 
@@ -94,7 +95,7 @@ Obrázek programu: žárovka 💡
 player.onChat("tabule", function () {
     let prezdivka = "FOX"
     let cislo = 94
-    blocks.print(prezdivka, GOLD_BLOCK, world(11, -53, -7), SOUTH)
+    blocks.print(prezdivka, GOLD_BLOCK, world(11, -54, -7), SOUTH)
 })
 ```
 
@@ -108,14 +109,14 @@ Obrázek programu: žárovka 💡
 player.onChat("tabule", function () {
     let prezdivka = "FOX"
     let cislo = 94
-    blocks.print(prezdivka, GOLD_BLOCK, world(11, -53, -7), SOUTH)
-    blocks.print("" + cislo, GOLD_BLOCK, world(11, -53, -7), SOUTH)
+    blocks.print(prezdivka, GOLD_BLOCK, world(11, -54, -7), SOUTH)
+    blocks.print("" + cislo, GOLD_BLOCK, world(11, -54, -7), SOUTH)
 })
 ```
 
 ## Krok 8 z 8
 
-V druhém „tiskni“ změň výšku (prostřední číslo) na **-59**. Číslo 94 bude pod nápisem FOX.
+V druhém „tiskni“ změň výšku (prostřední číslo) na **-60**. Číslo 94 bude pod nápisem FOX.
 
 Obrázek programu: žárovka 💡
 
@@ -123,8 +124,8 @@ Obrázek programu: žárovka 💡
 player.onChat("tabule", function () {
     let prezdivka = "FOX"
     let cislo = 94
-    blocks.print(prezdivka, GOLD_BLOCK, world(11, -53, -7), SOUTH)
-    blocks.print("" + cislo, GOLD_BLOCK, world(11, -59, -7), SOUTH)
+    blocks.print(prezdivka, GOLD_BLOCK, world(11, -54, -7), SOUTH)
+    blocks.print("" + cislo, GOLD_BLOCK, world(11, -60, -7), SOUTH)
 })
 ```
 
@@ -136,8 +137,8 @@ Klikni na žárovku 💡: takhle vypadá hotový program. Porovnej ho se svým a
 player.onChat("tabule", function () {
     let prezdivka = "FOX"
     let cislo = 94
-    blocks.print(prezdivka, GOLD_BLOCK, world(11, -53, -7), SOUTH)
-    blocks.print("" + cislo, GOLD_BLOCK, world(11, -59, -7), SOUTH)
+    blocks.print(prezdivka, GOLD_BLOCK, world(11, -54, -7), SOUTH)
+    blocks.print("" + cislo, GOLD_BLOCK, world(11, -60, -7), SOUTH)
 })
 ```
 
