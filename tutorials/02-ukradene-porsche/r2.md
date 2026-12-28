@@ -1,4 +1,4 @@
-### @diffs true
+### @diffs false
 ### @hideIteration true
 
 # Úkol 3: Které stopy jsou pravé
@@ -24,20 +24,22 @@ player.onChat("hledej", function () {
 
 Agent projde 9 dlaždic. Pod každou se podívá: když je pod ním zlato, sebere ho jako důkaz. Železo nechá ležet. Chatový příkaz: hledej
 
-## Krok 1 z 4 @showdialog
+## Krok 1 z 4
 
 Z kategorie Hráč vlož „když je v chatu příkaz“ s textem hledej.
 
-Obrázek ukazuje, jak má program po tomhle kroku vypadat. Klikni na Ok a postav to. Když okno zavřeš a chceš ho znovu, klikni nahoře na šipku ‹ a pak zpátky na ›.
+Klikni na žárovku 💡: ukáže, jak má program po tomhle kroku vypadat. Zavřeš ji křížkem. Až to budeš mít, klikni na **Další**.
 
 ```blocks
 player.onChat("hledej", function () {
 })
 ```
 
-## Krok 2 z 4 @showdialog
+## Krok 2 z 4
 
 Přidej „opakuj 9 krát“ ze Smyček a do něj „agente přesuň se vpřed o 1“.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("hledej", function () {
@@ -47,9 +49,11 @@ player.onChat("hledej", function () {
 })
 ```
 
-## Krok 3 z 4 @showdialog
+## Krok 3 z 4
 
 Pod krok, pořád uvnitř cyklu, vlož z Logiky „když“. Do podmínky dej „agente zkontroluj blok dolů“ = Zlatý blok.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("hledej", function () {
@@ -61,9 +65,11 @@ player.onChat("hledej", function () {
 })
 ```
 
-## Krok 4 z 4 @showdialog
+## Krok 4 z 4
 
 Do „když“ vlož „agente znič dolů“. Zlato sebere, železo nechá.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("hledej", function () {
@@ -76,9 +82,9 @@ player.onChat("hledej", function () {
 })
 ```
 
-## Celý program @showdialog
+## Celý program
 
-Takhle vypadá hotový program. Porovnej ho se svým. Pak klikni na zelené tlačítko ▶ vpravo dole.
+Klikni na žárovku 💡: takhle vypadá hotový program. Porovnej ho se svým a pak klikni na **Další**.
 
 ```blocks
 player.onChat("hledej", function () {

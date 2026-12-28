@@ -1,4 +1,4 @@
-### @diffs true
+### @diffs false
 ### @hideIteration true
 
 # Úkol 1: Tabule „Co víme?“
@@ -22,20 +22,22 @@ player.onChat("tabule", function () {
 
 Napíšeme na tabuli, co víme. Velkým písmem, ať to vidí celý tým. Přezdívku a číslo si ulož do dvou proměnných a vytiskni je ze zlatých bloků nad černou čárou na zemi: FOX nahoru, 94 pod to. Chatový příkaz: tabule
 
-## Krok 1 z 8 @showdialog
+## Krok 1 z 8
 
 Kategorie **Hráč** (modrá): přetáhni „když je v chatu příkaz“ na plochu. Do bílého okénka napiš **tabule**.
 
-Obrázek ukazuje, jak má program po tomhle kroku vypadat. Klikni na Ok a postav to. Když okno zavřeš a chceš ho znovu, klikni nahoře na šipku ‹ a pak zpátky na ›.
+Klikni na žárovku 💡: ukáže, jak má program po tomhle kroku vypadat. Zavřeš ji křížkem. Až to budeš mít, klikni na **Další**.
 
 ```blocks
 player.onChat("tabule", function () {
 })
 ```
 
-## Krok 2 z 8 @showdialog
+## Krok 2 z 8
 
 Proměnná je pojmenovaná krabička na údaj. Otevři kategorii **Proměnné** (červená) a klikni na tlačítko **Vytvořit proměnnou…**. Do okna napiš **prezdivka** a klikni na **OK**. V kategorii se objeví nové bloky: přetáhni „nastav prezdivka na 0“ dovnitř bloku chatu.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("tabule", function () {
@@ -43,9 +45,11 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 3 z 8 @showdialog
+## Krok 3 z 8
 
 Teď do krabičky vložíme text. Klikni na **Pokročilé** (dole v panelu) a pak na kategorii **Text**. Přetáhni první blok, prázdné bílé okénko s uvozovkami „ " " “, a pusť ho na nulu v bloku „nastav prezdivka na 0“. Klikni do okénka a napiš **FOX** (velkými písmeny).
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("tabule", function () {
@@ -53,9 +57,11 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 4 z 8 @showdialog
+## Krok 4 z 8
 
 Druhá krabička na číslo: v **Proměnné** znovu klikni na **Vytvořit proměnnou…**, napiš **cislo** a **OK**. Přetáhni „nastav cislo na 0“ pod první blok „nastav“ (když v roletce stojí jiné jméno, vyber v ní **cislo**). Klikni na nulu a přepiš ji na **94**. Číslo nepotřebuje uvozovky.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("tabule", function () {
@@ -64,9 +70,11 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 5 z 8 @showdialog
+## Krok 5 z 8
 
 Kategorie **Bloky**: přetáhni „tiskni … z … na … podél …“ pod „nastav cislo“. Do prvního okénka vlož kulatý blok **prezdivka** z Proměnných. V roletce bloku vyber **Zlatý blok**.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("tabule", function () {
@@ -76,9 +84,11 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 6 z 8 @showdialog
+## Krok 6 z 8
 
 Okénko „na“ obsahuje „~0 ~0 ~0“. Vyměň ho za blok **svět 0 0 0** z kategorie **Pozice** a čísla přepiš na **11 -53 -7**. Poslední roletku nech na **jih**.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("tabule", function () {
@@ -88,9 +98,11 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 7 z 8 @showdialog
+## Krok 7 z 8
 
 Klikni pravým tlačítkem na blok „tiskni“ → **Duplikovat** a kopii dej pod něj. Do textového okénka kopie vlož místo prezdivka proměnnou **cislo**. Blok „tiskni“ si číslo sám převede na text.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("tabule", function () {
@@ -101,9 +113,11 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 8 z 8 @showdialog
+## Krok 8 z 8
 
 V druhém „tiskni“ změň výšku (prostřední číslo) na **-59**. Číslo 94 bude pod nápisem FOX.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("tabule", function () {
@@ -114,9 +128,9 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Celý program @showdialog
+## Celý program
 
-Takhle vypadá hotový program. Porovnej ho se svým. Pak klikni na zelené tlačítko ▶ vpravo dole.
+Klikni na žárovku 💡: takhle vypadá hotový program. Porovnej ho se svým a pak klikni na **Další**.
 
 ```blocks
 player.onChat("tabule", function () {

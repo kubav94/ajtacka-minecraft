@@ -1,4 +1,4 @@
-### @diffs true
+### @diffs false
 ### @hideIteration true
 
 # Úkol 20: Velká zkouška
@@ -35,11 +35,11 @@ player.onChat("zkouska", function () {
 
 Děláš to v cyklu s podmínkami a funkcí vez(vyska). Chatový příkaz: zkouska
 
-## Krok 1 z 4 @showdialog
+## Krok 1 z 4
 
 Z Funkcí vytvoř funkci vez s parametrem vyska: „opakuj vyska krát“ umísti dolů a nahoru o 1.
 
-Obrázek ukazuje, jak má program po tomhle kroku vypadat. Klikni na Ok a postav to. Když okno zavřeš a chceš ho znovu, klikni nahoře na šipku ‹ a pak zpátky na ›.
+Klikni na žárovku 💡: ukáže, jak má program po tomhle kroku vypadat. Zavřeš ji křížkem. Až to budeš mít, klikni na **Další**.
 
 ```blocks
 function vez (vyska: number) {
@@ -50,9 +50,11 @@ function vez (vyska: number) {
 }
 ```
 
-## Krok 2 z 4 @showdialog
+## Krok 2 z 4
 
 Vlož „když je v chatu příkaz“ s textem zkouska. Nastav prkna a „opakuj 10 krát“: vpřed o 1.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 function vez (vyska: number) {
@@ -69,9 +71,11 @@ player.onChat("zkouska", function () {
 })
 ```
 
-## Krok 3 z 4 @showdialog
+## Krok 3 z 4
 
 Do cyklu: když zlato, znič; jinak když vzduch, polož.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 function vez (vyska: number) {
@@ -93,9 +97,11 @@ player.onChat("zkouska", function () {
 })
 ```
 
-## Krok 4 z 4 @showdialog
+## Krok 4 z 4
 
 Po cyklu „vpřed o 1“ a „vez 3“.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 function vez (vyska: number) {
@@ -119,9 +125,9 @@ player.onChat("zkouska", function () {
 })
 ```
 
-## Celý program @showdialog
+## Celý program
 
-Takhle vypadá hotový program. Porovnej ho se svým. Pak klikni na zelené tlačítko ▶ vpravo dole.
+Klikni na žárovku 💡: takhle vypadá hotový program. Porovnej ho se svým a pak klikni na **Další**.
 
 ```blocks
 function vez (vyska: number) {

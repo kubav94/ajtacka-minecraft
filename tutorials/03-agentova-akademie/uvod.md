@@ -1,4 +1,4 @@
-### @diffs true
+### @diffs false
 ### @hideIteration true
 
 # Úkol 1: První kroky
@@ -19,20 +19,22 @@ player.onChat("jed", function () {
 
 Agent stojí na světle modré dlaždici, otočený na východ. Pošli ho na zelenou: 8 kroků dopředu. Chatový příkaz: jed
 
-## Krok 1 z 2 @showdialog
+## Krok 1 z 2
 
 Z kategorie Hráč přetáhni „když je v chatu příkaz“ a napiš jed (bez háčků).
 
-Obrázek ukazuje, jak má program po tomhle kroku vypadat. Klikni na Ok a postav to. Když okno zavřeš a chceš ho znovu, klikni nahoře na šipku ‹ a pak zpátky na ›.
+Klikni na žárovku 💡: ukáže, jak má program po tomhle kroku vypadat. Zavřeš ji křížkem. Až to budeš mít, klikni na **Další**.
 
 ```blocks
 player.onChat("jed", function () {
 })
 ```
 
-## Krok 2 z 2 @showdialog
+## Krok 2 z 2
 
 Z kategorie Agent přidej „agente přesuň se vpřed o 8“.
+
+Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("jed", function () {
@@ -40,9 +42,9 @@ player.onChat("jed", function () {
 })
 ```
 
-## Celý program @showdialog
+## Celý program
 
-Takhle vypadá hotový program. Porovnej ho se svým. Pak klikni na zelené tlačítko ▶ vpravo dole.
+Klikni na žárovku 💡: takhle vypadá hotový program. Porovnej ho se svým a pak klikni na **Další**.
 
 ```blocks
 player.onChat("jed", function () {
