@@ -22,18 +22,18 @@ player.onChat("tabule", function () {
 
 Napíšeme na tabuli, co víme. Velkým písmem, ať to vidí celý tým. Přezdívku a číslo si ulož do dvou proměnných a vytiskni je ze zlatých bloků nad černou čárou na zemi: FOX nahoru, 94 pod to. Chatový příkaz: tabule
 
-## Krok 1 z 8 @showhint
+## Krok 1 z 8 @showdialog
 
 Kategorie **Hráč** (modrá): přetáhni „když je v chatu příkaz“ na plochu. Do bílého okénka napiš **tabule**.
 
-Jak má program po tomhle kroku vypadat, ukáže okno s nápovědou: nový blok je barevný, starší šedé. Zavřeš ho křížkem, znovu otevřeš žárovkou 💡.
+Obrázek ukazuje, jak má program po tomhle kroku vypadat. Klikni na Ok a postav to. Když okno zavřeš a chceš ho znovu, klikni nahoře na šipku ‹ a pak zpátky na ›.
 
 ```blocks
 player.onChat("tabule", function () {
 })
 ```
 
-## Krok 2 z 8 @showhint
+## Krok 2 z 8 @showdialog
 
 Kategorie **Proměnné**: klikni na „Vytvořit proměnnou…“ a pojmenuj ji **prezdivka**. Blok „nastav prezdivka na 0“ vlož do bloku chatu.
 
@@ -43,7 +43,7 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 3 z 8 @showhint
+## Krok 3 z 8 @showdialog
 
 Kategorie **Text**: vezmi prázdný textový blok „“ a vlož ho místo nuly. Napiš do něj **FOX** (velkými písmeny).
 
@@ -53,7 +53,7 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 4 z 8 @showhint
+## Krok 4 z 8 @showdialog
 
 Vytvoř druhou proměnnou **cislo**. Blok „nastav cislo na 0“ dej pod první a nulu přepiš na **94**.
 
@@ -64,7 +64,7 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 5 z 8 @showhint
+## Krok 5 z 8 @showdialog
 
 Kategorie **Bloky**: přetáhni „tiskni … z … na … podél …“ pod „nastav cislo“. Do prvního okénka vlož kulatý blok **prezdivka** z Proměnných. V roletce bloku vyber **Zlatý blok**.
 
@@ -76,7 +76,7 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 6 z 8 @showhint
+## Krok 6 z 8 @showdialog
 
 Okénko „na“ obsahuje „~0 ~0 ~0“. Vyměň ho za blok **svět 0 0 0** z kategorie **Pozice** a čísla přepiš na **11 -53 -7**. Poslední roletku nech na **jih**.
 
@@ -88,7 +88,7 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 7 z 8 @showhint
+## Krok 7 z 8 @showdialog
 
 Klikni pravým tlačítkem na blok „tiskni“ → **Duplikovat** a kopii dej pod něj. Do textového okénka kopie vlož místo prezdivka proměnnou **cislo**. Blok „tiskni“ si číslo sám převede na text.
 
@@ -101,7 +101,7 @@ player.onChat("tabule", function () {
 })
 ```
 
-## Krok 8 z 8 @showhint
+## Krok 8 z 8 @showdialog
 
 V druhém „tiskni“ změň výšku (prostřední číslo) na **-59**. Číslo 94 bude pod nápisem FOX.
 
