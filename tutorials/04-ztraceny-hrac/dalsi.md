@@ -29,18 +29,18 @@ player.onChat("signal", function () {
 
 Domluvili jsme si signál: věž z pater modrá, bílá, modrá, bílá, modrá, bílá a nahoře Mořská lucerna. Pak ohňostroj a nápis pro všechny. Chatový příkaz: signal
 
-## Krok 1 z 9
+## Krok 1 z 9 @showhint
 
 Kategorie **Funkce**: „Vytvořit funkci…“ **patro** se dvěma parametry typu **Číslo**: **vyska** a **blok** (bloky jsou v MakeCode čísla).
 
-Jak má program po tomhle kroku vypadat, ukazuje nápověda pod textem (žárovka 💡). Nově přidaný blok je zvýrazněný.
+Jak má program po tomhle kroku vypadat, ukáže okno s nápovědou: nový blok je barevný, starší šedé. Zavřeš ho křížkem, znovu otevřeš žárovkou 💡.
 
 ```blocks
 function patro (vyska: number, blok: number) {
 }
 ```
 
-## Krok 2 z 9
+## Krok 2 z 9 @showhint
 
 Do funkce „vyplň“: jako blok vlož parametr **blok**, pozice **svět 150 vyska -1** a **svět 152 vyska 1**.
 
@@ -50,7 +50,7 @@ function patro (vyska: number, blok: number) {
 }
 ```
 
-## Krok 3 z 9
+## Krok 3 z 9 @showhint
 
 „když je v chatu příkaz“ **signal**. Vytvoř proměnnou **barvy** a nastav ji na pole (kategorie **Pole**): modrý, bílý, modrý, bílý, modrý, bílý beton a **Mořská lucerna**.
 
@@ -63,7 +63,7 @@ player.onChat("signal", function () {
 })
 ```
 
-## Krok 4 z 9
+## Krok 4 z 9 @showhint
 
 Vytvoř proměnnou **i** a „nastav i na **0**“.
 
@@ -77,7 +77,7 @@ player.onChat("signal", function () {
 })
 ```
 
-## Krok 5 z 9
+## Krok 5 z 9 @showhint
 
 Kategorie **Smyčky**: „dokud“. Podmínka z Logiky „0 < 0“: vlevo **i**, vpravo **délka pole barvy** (kategorie Pole).
 
@@ -93,7 +93,7 @@ player.onChat("signal", function () {
 })
 ```
 
-## Krok 6 z 9
+## Krok 6 z 9 @showhint
 
 Do cyklu „zavolej patro“: vyska = **-60 + i** (Matematika), blok = **barvy získej hodnotu na i** (kategorie Pole).
 
@@ -110,7 +110,7 @@ player.onChat("signal", function () {
 })
 ```
 
-## Krok 7 z 9
+## Krok 7 z 9 @showhint
 
 Pod to (pořád v cyklu) **změň i o 1**. Bez toho by cyklus nikdy neskončil.
 
@@ -128,7 +128,7 @@ player.onChat("signal", function () {
 })
 ```
 
-## Krok 8 z 9
+## Krok 8 z 9 @showhint
 
 Pod cyklus (ne do něj) z kategorie **Hráč** **vykonej**: **summon fireworks_rocket 151 -52 0**.
 
@@ -147,7 +147,7 @@ player.onChat("signal", function () {
 })
 ```
 
-## Krok 9 z 9
+## Krok 9 z 9 @showhint
 
 Druhé **vykonej**: **title @a title Signál odeslán**. Policie uvidí signál.
 
