@@ -1,6 +1,6 @@
 {
     "name": "ajtacka-minecraft",
-    "version": "1.0.17",
+    "version": "1.0.19",
     "description": "Tutoriály k mapám Ajťácká detektivka pro Minecraft Education",
     "dependencies": {
         "core": "*",
@@ -46,7 +46,20 @@
         "tutorials/03-agentova-akademie/r7.md",
         "tutorials/03-agentova-akademie/r8.md",
         "tutorials/03-agentova-akademie/r9.md",
-        "tutorials/03-agentova-akademie/uvod.md"
+        "tutorials/03-agentova-akademie/uvod.md",
+        "tutorials/04-ztraceny-hrac/dalsi.md",
+        "tutorials/04-ztraceny-hrac/konec.md",
+        "tutorials/04-ztraceny-hrac/r0.md",
+        "tutorials/04-ztraceny-hrac/r1.md",
+        "tutorials/04-ztraceny-hrac/r2.md",
+        "tutorials/04-ztraceny-hrac/r3.md",
+        "tutorials/04-ztraceny-hrac/r4.md",
+        "tutorials/04-ztraceny-hrac/r5.md",
+        "tutorials/04-ztraceny-hrac/r6.md",
+        "tutorials/04-ztraceny-hrac/r7.md",
+        "tutorials/04-ztraceny-hrac/r8.md",
+        "tutorials/04-ztraceny-hrac/r9.md",
+        "tutorials/04-ztraceny-hrac/uvod.md"
     ],
     "supportedTargets": [
         "minecraft"

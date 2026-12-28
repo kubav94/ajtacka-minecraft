@@ -40,3 +40,16 @@ Krokové tutoriály pro Code Builder (MakeCode) k únikovým mapám Ajťácké a
 - 03-agentova-akademie/r8: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/03-agentova-akademie/r8
 - 03-agentova-akademie/r9: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/03-agentova-akademie/r9
 - 03-agentova-akademie/uvod: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/03-agentova-akademie/uvod
+- 04-ztraceny-hrac/dalsi: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/dalsi
+- 04-ztraceny-hrac/konec: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/konec
+- 04-ztraceny-hrac/r0: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/r0
+- 04-ztraceny-hrac/r1: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/r1
+- 04-ztraceny-hrac/r2: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/r2
+- 04-ztraceny-hrac/r3: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/r3
+- 04-ztraceny-hrac/r4: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/r4
+- 04-ztraceny-hrac/r5: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/r5
+- 04-ztraceny-hrac/r6: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/r6
+- 04-ztraceny-hrac/r7: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/r7
+- 04-ztraceny-hrac/r8: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/r8
+- 04-ztraceny-hrac/r9: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/r9
+- 04-ztraceny-hrac/uvod: https://minecraft.makecode.com/#tutorial:github:kubav94/ajtacka-minecraft/tutorials/04-ztraceny-hrac/uvod
