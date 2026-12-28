@@ -1,4 +1,3 @@
-### @explicitHints true
 ### @diffs true
 ### @hideIteration true
 
@@ -24,16 +23,18 @@ player.onChat("jed", function () {
 
 Agent stojí na světle modré dlaždici, otočený na východ. Pošli ho k zelené dlaždici u garáží: 5 kroků dopředu, otoč vpravo, 4 kroky, otoč vlevo, 5 kroků. Rovně to nejde, stojí tam obchodní dům. Chatový příkaz: jed
 
-## Krok 1 z 4
+## Krok 1 z 4 @showdialog
 
 Z kategorie Hráč přetáhni blok „když je v chatu příkaz“ a do okénka napiš jed (bez háčků).
+
+Obrázek ukazuje, jak má program po tomhle kroku vypadat. Klikni na Ok a postav to. Když okno zavřeš a chceš ho znovu, klikni nahoře na šipku ‹ a pak zpátky na ›.
 
 ```blocks
 player.onChat("jed", function () {
 })
 ```
 
-## Krok 2 z 4
+## Krok 2 z 4 @showdialog
 
 Dovnitř vlož z kategorie Agent „agente přesuň se vpřed o 5“.
 
@@ -43,7 +44,7 @@ player.onChat("jed", function () {
 })
 ```
 
-## Krok 3 z 4
+## Krok 3 z 4 @showdialog
 
 Přidej „agente otoč se vpravo“ a pod něj „agente přesuň se vpřed o 4“.
 
@@ -55,7 +56,7 @@ player.onChat("jed", function () {
 })
 ```
 
-## Krok 4 z 4
+## Krok 4 z 4 @showdialog
 
 Nakonec „agente otoč se vlevo“ a „agente přesuň se vpřed o 5“.
 
@@ -69,9 +70,9 @@ player.onChat("jed", function () {
 })
 ```
 
-## Celý program @resetDiff
+## Celý program @showdialog
 
-Takhle vypadá celý program. Porovnej ho se svým, pak klikni na zelené tlačítko ▶ vpravo dole.
+Takhle vypadá hotový program. Porovnej ho se svým. Pak klikni na zelené tlačítko ▶ vpravo dole.
 
 ```blocks
 player.onChat("jed", function () {

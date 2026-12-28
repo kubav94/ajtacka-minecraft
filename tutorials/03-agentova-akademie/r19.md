@@ -1,4 +1,3 @@
-### @explicitHints true
 ### @diffs true
 ### @hideIteration true
 
@@ -21,10 +20,8 @@ player.onChat("zkouska", function () {
         agent.move(FORWARD, 1)
         if (agent.inspect(AgentInspection.Block, DOWN) == GOLD_BLOCK) {
             agent.destroy(DOWN)
-        } else {
-            if (agent.inspect(AgentInspection.Block, DOWN) == AIR) {
-                agent.place(DOWN)
-            }
+        } else if (agent.inspect(AgentInspection.Block, DOWN) == AIR) {
+            agent.place(DOWN)
         }
     }
     agent.move(FORWARD, 1)
@@ -38,9 +35,11 @@ player.onChat("zkouska", function () {
 
 Děláš to v cyklu s podmínkami a funkcí vez(vyska). Chatový příkaz: zkouska
 
-## Krok 1 z 4
+## Krok 1 z 4 @showdialog
 
 Z Funkcí vytvoř funkci vez s parametrem vyska: „opakuj vyska krát“ umísti dolů a nahoru o 1.
+
+Obrázek ukazuje, jak má program po tomhle kroku vypadat. Klikni na Ok a postav to. Když okno zavřeš a chceš ho znovu, klikni nahoře na šipku ‹ a pak zpátky na ›.
 
 ```blocks
 function vez (vyska: number) {
@@ -51,7 +50,7 @@ function vez (vyska: number) {
 }
 ```
 
-## Krok 2 z 4
+## Krok 2 z 4 @showdialog
 
 Vlož „když je v chatu příkaz“ s textem zkouska. Nastav prkna a „opakuj 10 krát“: vpřed o 1.
 
@@ -70,7 +69,7 @@ player.onChat("zkouska", function () {
 })
 ```
 
-## Krok 3 z 4
+## Krok 3 z 4 @showdialog
 
 Do cyklu: když zlato, znič; jinak když vzduch, polož.
 
@@ -87,16 +86,14 @@ player.onChat("zkouska", function () {
         agent.move(FORWARD, 1)
         if (agent.inspect(AgentInspection.Block, DOWN) == GOLD_BLOCK) {
             agent.destroy(DOWN)
-        } else {
-            if (agent.inspect(AgentInspection.Block, DOWN) == AIR) {
-                agent.place(DOWN)
-            }
+        } else if (agent.inspect(AgentInspection.Block, DOWN) == AIR) {
+            agent.place(DOWN)
         }
     }
 })
 ```
 
-## Krok 4 z 4
+## Krok 4 z 4 @showdialog
 
 Po cyklu „vpřed o 1“ a „vez 3“.
 
@@ -113,10 +110,8 @@ player.onChat("zkouska", function () {
         agent.move(FORWARD, 1)
         if (agent.inspect(AgentInspection.Block, DOWN) == GOLD_BLOCK) {
             agent.destroy(DOWN)
-        } else {
-            if (agent.inspect(AgentInspection.Block, DOWN) == AIR) {
-                agent.place(DOWN)
-            }
+        } else if (agent.inspect(AgentInspection.Block, DOWN) == AIR) {
+            agent.place(DOWN)
         }
     }
     agent.move(FORWARD, 1)
@@ -124,9 +119,9 @@ player.onChat("zkouska", function () {
 })
 ```
 
-## Celý program @resetDiff
+## Celý program @showdialog
 
-Takhle vypadá celý program. Porovnej ho se svým, pak klikni na zelené tlačítko ▶ vpravo dole.
+Takhle vypadá hotový program. Porovnej ho se svým. Pak klikni na zelené tlačítko ▶ vpravo dole.
 
 ```blocks
 function vez (vyska: number) {
@@ -141,10 +136,8 @@ player.onChat("zkouska", function () {
         agent.move(FORWARD, 1)
         if (agent.inspect(AgentInspection.Block, DOWN) == GOLD_BLOCK) {
             agent.destroy(DOWN)
-        } else {
-            if (agent.inspect(AgentInspection.Block, DOWN) == AIR) {
-                agent.place(DOWN)
-            }
+        } else if (agent.inspect(AgentInspection.Block, DOWN) == AIR) {
+            agent.place(DOWN)
         }
     }
     agent.move(FORWARD, 1)

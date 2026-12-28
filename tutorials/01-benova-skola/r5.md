@@ -1,4 +1,3 @@
-### @explicitHints true
 ### @diffs true
 ### @hideIteration true
 
@@ -25,16 +24,18 @@ player.onChat("majaky", function () {
 
 Mohl bys napsat třikrát to samé. Programátor si ale napíše vlastní funkci „majak“ s parametry x a z a pak ji jen třikrát zavolá: majak(84, -4), majak(88, 4), majak(92, -4). Funkce vyplní sloupec od výšky -60 do -58. Chatový příkaz: majaky
 
-## Krok 1 z 4
+## Krok 1 z 4 @showdialog
 
 V kategorii Funkce klikni na „Vytvořit funkci…“, pojmenuj ji majak a přidej dva parametry typu Číslo: x a z.
+
+Obrázek ukazuje, jak má program po tomhle kroku vypadat. Klikni na Ok a postav to. Když okno zavřeš a chceš ho znovu, klikni nahoře na šipku ‹ a pak zpátky na ›.
 
 ```blocks
 function majak (x: number, z: number) {
 }
 ```
 
-## Krok 2 z 4
+## Krok 2 z 4 @showdialog
 
 Do funkce vlož „vyplň Mořská lucerna z svět (x, -60, z) do svět (x, -58, z)“ z kategorie Bloky. x a z přetáhni z hlavičky funkce.
 
@@ -44,7 +45,7 @@ function majak (x: number, z: number) {
 }
 ```
 
-## Krok 3 z 4
+## Krok 3 z 4 @showdialog
 
 Vlož „když je v chatu příkaz“ s textem majaky a do něj z kategorie Funkce „vykonej majak“ s čísly 84 a -4.
 
@@ -57,7 +58,7 @@ player.onChat("majaky", function () {
 })
 ```
 
-## Krok 4 z 4
+## Krok 4 z 4 @showdialog
 
 Přidej ještě dvakrát „vykonej majak“: s čísly 88 a 4, pak 92 a -4. Jedna funkce, tři majáky.
 
@@ -72,9 +73,9 @@ player.onChat("majaky", function () {
 })
 ```
 
-## Celý program @resetDiff
+## Celý program @showdialog
 
-Takhle vypadá celý program. Porovnej ho se svým, pak klikni na zelené tlačítko ▶ vpravo dole.
+Takhle vypadá hotový program. Porovnej ho se svým. Pak klikni na zelené tlačítko ▶ vpravo dole.
 
 ```blocks
 function majak (x: number, z: number) {

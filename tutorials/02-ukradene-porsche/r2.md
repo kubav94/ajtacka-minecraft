@@ -1,4 +1,3 @@
-### @explicitHints true
 ### @diffs true
 ### @hideIteration true
 
@@ -25,16 +24,18 @@ player.onChat("hledej", function () {
 
 Agent projde 9 dlaždic. Pod každou se podívá: když je pod ním zlato, sebere ho jako důkaz. Železo nechá ležet. Chatový příkaz: hledej
 
-## Krok 1 z 4
+## Krok 1 z 4 @showdialog
 
 Z kategorie Hráč vlož „když je v chatu příkaz“ s textem hledej.
+
+Obrázek ukazuje, jak má program po tomhle kroku vypadat. Klikni na Ok a postav to. Když okno zavřeš a chceš ho znovu, klikni nahoře na šipku ‹ a pak zpátky na ›.
 
 ```blocks
 player.onChat("hledej", function () {
 })
 ```
 
-## Krok 2 z 4
+## Krok 2 z 4 @showdialog
 
 Přidej „opakuj 9 krát“ ze Smyček a do něj „agente přesuň se vpřed o 1“.
 
@@ -46,7 +47,7 @@ player.onChat("hledej", function () {
 })
 ```
 
-## Krok 3 z 4
+## Krok 3 z 4 @showdialog
 
 Pod krok, pořád uvnitř cyklu, vlož z Logiky „když“. Do podmínky dej „agente zkontroluj blok dolů“ = Zlatý blok.
 
@@ -60,7 +61,7 @@ player.onChat("hledej", function () {
 })
 ```
 
-## Krok 4 z 4
+## Krok 4 z 4 @showdialog
 
 Do „když“ vlož „agente znič dolů“. Zlato sebere, železo nechá.
 
@@ -75,9 +76,9 @@ player.onChat("hledej", function () {
 })
 ```
 
-## Celý program @resetDiff
+## Celý program @showdialog
 
-Takhle vypadá celý program. Porovnej ho se svým, pak klikni na zelené tlačítko ▶ vpravo dole.
+Takhle vypadá hotový program. Porovnej ho se svým. Pak klikni na zelené tlačítko ▶ vpravo dole.
 
 ```blocks
 player.onChat("hledej", function () {
