@@ -1,60 +1,60 @@
 ### @diffs false
 ### @hideIteration true
 
-# Úkol 1: Rozbitý nápis
+# Úkol 1: Pokoj bez oken
 
 ```template
 //
 ```
 
 ```ghost
-player.onChat("napis", function () {
-    let text = "OK"
-    blocks.print(text, GOLD_BLOCK, world(3, -60, -5), EAST)
+player.onChat("cas", function () {
+    player.execute("time set 5500")
+    player.execute("give @s clock")
 })
 ```
 
-## Úkol 1: Rozbitý nápis @showdialog
+## Úkol 1: Pokoj bez oken @showdialog
 
-**Ben:** Vítej u pohovoru do detektivní kanceláře! Právě jsi slyšel, jak Valerian uvízl v zamčeném pokoji. Než tě za ním pustíme, musíš umět základy.
+**Valerian Drake:** Konečně někdo! Probudil jsem se tady a hlava mi třeští. Pokoj nemá okna a dveře jsou zamčené. Mám jen hodinky a diktafon.
 
-Tady na zdi má svítit OK, ale nesvítí. Někdo v programu zapomněl uvozovky. Ulož text OK do proměnné a vytiskni ho ze zlata.
+Neznámý hlas chce čtyřmístný kód. Čísla jsou prý všude kolem. A taky říkal, ať zkontroluju, kolik je hodin. Hodinky se ale zastavily. Nastav čas a podej mi je, stačí na to dva hotové příkazy.
 
-Stiskni C a naprogramuj to. Chatový příkaz: napis
+Stiskni C a naprogramuj to. Chatový příkaz: cas
 
 ## Krok 1 z 3
 
-Kategorie **Hráč**: přetáhni „když je v chatu příkaz“ na plochu. Do bílého okénka napiš **napis**.
+Kategorie **Hráč**: přetáhni „když je v chatu příkaz“ na plochu. Do bílého okénka napiš **cas**.
 
 Klikni na žárovku 💡: ukáže, jak má program po tomhle kroku vypadat. Zavřeš ji křížkem. Až to budeš mít, klikni na **Další**.
 
 ```blocks
-player.onChat("napis", function () {
+player.onChat("cas", function () {
 })
 ```
 
 ## Krok 2 z 3
 
-Kategorie **Proměnné**: „Vytvořit proměnnou…“ **text**. Vlož „nastav **text** na“ a do něj textový blok (kategorie **Pokročilé → Text**) s písmeny **OK**.
+Kategorie **Hráč**: dovnitř dej blok „**vykonej**“ a napiš do něj **time set 5500**. To je 11 hodin a 30 minut.
 
 Obrázek programu: žárovka 💡
 
 ```blocks
-player.onChat("napis", function () {
-    let text = "OK"
+player.onChat("cas", function () {
+    player.execute("time set 5500")
 })
 ```
 
 ## Krok 3 z 3
 
-Kategorie **Bloky**: „**tiskni** … z … na … podél“. Dej do něj proměnnou **text**, **Zlatý blok**, blok **svět 3 -60 -5** a směr **východ**.
+Pod něj druhý blok „**vykonej**“ s textem **give @s clock**.
 
 Obrázek programu: žárovka 💡
 
 ```blocks
-player.onChat("napis", function () {
-    let text = "OK"
-    blocks.print(text, GOLD_BLOCK, world(3, -60, -5), EAST)
+player.onChat("cas", function () {
+    player.execute("time set 5500")
+    player.execute("give @s clock")
 })
 ```
 
@@ -63,9 +63,9 @@ player.onChat("napis", function () {
 Klikni na žárovku 💡: takhle vypadá hotový program. Porovnej ho se svým a pak klikni na **Další**.
 
 ```blocks
-player.onChat("napis", function () {
-    let text = "OK"
-    blocks.print(text, GOLD_BLOCK, world(3, -60, -5), EAST)
+player.onChat("cas", function () {
+    player.execute("time set 5500")
+    player.execute("give @s clock")
 })
 ```
 
@@ -73,10 +73,10 @@ player.onChat("napis", function () {
 
 1. Klikni na zelené ▶ vpravo dole.
 2. Zavři Code Builder (Esc).
-3. Napiš do chatu **napis**.
+3. Napiš do chatu **cas**.
 
 Nic se nestalo? Znovu ▶ a příkaz. Špatný program běží taky, svět sám řekne, co nesedí.
 
-Na zdi svítí zlatý nápis OK. Staví se v růžovém rámečku na zemi.
+V inventáři máš hodinky.
 
-Dveře zůstaly zavřené? Promluv si s postavou (Ben) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.
+Dveře zůstaly zavřené? Promluv si s postavou (Valerian Drake) a vyber „Zkontroluj můj úkol“. Řekne ti, co ještě chybí.

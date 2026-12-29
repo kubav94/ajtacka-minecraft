@@ -1,7 +1,7 @@
 ### @diffs false
 ### @hideIteration true
 
-# Úkol 18: Jméno detektiva
+# Úkol 16: Jméno detektiva
 
 ```template
 //
@@ -10,13 +10,13 @@
 ```ghost
 player.onChat("jmeno", function () {
     let jmeno = "VD"
-    blocks.print(jmeno, GOLD_BLOCK, world(275, -60, -5), EAST)
-    player.execute("summon fireworks_rocket 280 -52 -3")
+    blocks.print(jmeno, GOLD_BLOCK, world(243, -60, -5), EAST)
+    player.execute("summon fireworks_rocket 248 -52 -3")
     player.execute("give @s compass")
 })
 ```
 
-## Úkol 18: Jméno detektiva @showdialog
+## Úkol 16: Jméno detektiva @showdialog
 
 **Valerian Drake:** Poslední dveře se ptají: Jak se jmenuje detektiv, který případ vyřešil? Mohl bych napsat VD, Valerian Drake. Ale tenhle případ jsi vyřešil ty.
 
@@ -49,28 +49,28 @@ player.onChat("jmeno", function () {
 
 ## Krok 3 z 5
 
-„**Tiskni jmeno** z **Zlatý blok** na **svět 275 -60 -5** podél **východ**“.
+„**Tiskni jmeno** z **Zlatý blok** na **svět 243 -60 -5** podél **východ**“.
 
 Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("jmeno", function () {
     let jmeno = "VD"
-    blocks.print(jmeno, GOLD_BLOCK, world(275, -60, -5), EAST)
+    blocks.print(jmeno, GOLD_BLOCK, world(243, -60, -5), EAST)
 })
 ```
 
 ## Krok 4 z 5
 
-Kategorie **Hráč**: „**vykonej**“ s textem **summon fireworks_rocket 280 -52 -3**.
+Kategorie **Hráč**: „**vykonej**“ s textem **summon fireworks_rocket 248 -52 -3**.
 
 Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("jmeno", function () {
     let jmeno = "VD"
-    blocks.print(jmeno, GOLD_BLOCK, world(275, -60, -5), EAST)
-    player.execute("summon fireworks_rocket 280 -52 -3")
+    blocks.print(jmeno, GOLD_BLOCK, world(243, -60, -5), EAST)
+    player.execute("summon fireworks_rocket 248 -52 -3")
 })
 ```
 
@@ -83,8 +83,8 @@ Obrázek programu: žárovka 💡
 ```blocks
 player.onChat("jmeno", function () {
     let jmeno = "VD"
-    blocks.print(jmeno, GOLD_BLOCK, world(275, -60, -5), EAST)
-    player.execute("summon fireworks_rocket 280 -52 -3")
+    blocks.print(jmeno, GOLD_BLOCK, world(243, -60, -5), EAST)
+    player.execute("summon fireworks_rocket 248 -52 -3")
     player.execute("give @s compass")
 })
 ```
@@ -96,8 +96,8 @@ Klikni na žárovku 💡: takhle vypadá hotový program. Porovnej ho se svým a
 ```blocks
 player.onChat("jmeno", function () {
     let jmeno = "VD"
-    blocks.print(jmeno, GOLD_BLOCK, world(275, -60, -5), EAST)
-    player.execute("summon fireworks_rocket 280 -52 -3")
+    blocks.print(jmeno, GOLD_BLOCK, world(243, -60, -5), EAST)
+    player.execute("summon fireworks_rocket 248 -52 -3")
     player.execute("give @s compass")
 })
 ```

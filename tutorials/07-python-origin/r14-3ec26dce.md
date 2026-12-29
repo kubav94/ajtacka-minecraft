@@ -1,7 +1,7 @@
 ### @diffs false
 ### @hideIteration true
 
-# Úkol 17: Tajemství váhy
+# Úkol 15: Tajemství váhy
 
 ```template
 //
@@ -9,21 +9,21 @@
 
 ```ghost
 player.onChat("vaha", function () {
-    let spravna = 88680
-    let valerian = 88910
+    let spravna = 88904
+    let valerian = 89134
     let hledana = valerian - spravna
     let vahy = [56, 230, 16, 120]
     for (let index = 0; index <= 3; index++) {
         if (vahy[index] == hledana) {
-            blocks.place(REDSTONE_BLOCK, world(260 + index * 2, -60, -4))
+            blocks.place(REDSTONE_BLOCK, world(228 + index * 2, -60, -4))
         }
     }
 })
 ```
 
-## Úkol 17: Tajemství váhy @showdialog
+## Úkol 15: Tajemství váhy @showdialog
 
-**Valerian Drake:** Podlaha je váha! Pustí mě dál, jen když bude ukazovat 88 680 gramů. S celou brašnou ale vážím 88 910. Jednu věc musím odložit, a to přesně tu, která váží rozdíl.
+**Valerian Drake:** Podlaha je váha! Na zdi je 196 liber, to je 88 904 gramů. Jen s takovou váhou se mříž zvedne. S celou brašnou ale vážím 89 134. Jednu věc musím odložit, a to přesně tu, která váží rozdíl.
 
 Zelený klíč má 56 gramů, baterka 230, modrý klíč 16 a notes 120. Spočítej rozdíl a nech program najít správnou věc.
 
@@ -42,14 +42,14 @@ player.onChat("vaha", function () {
 
 ## Krok 2 z 6
 
-Vytvoř proměnné **spravna** a **valerian**. „Nastav **spravna** na **88680**“ a „nastav **valerian** na **88910**“.
+Vytvoř proměnné **spravna** a **valerian**. „Nastav **spravna** na **88904**“ a „nastav **valerian** na **89134**“.
 
 Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("vaha", function () {
-    let spravna = 88680
-    let valerian = 88910
+    let spravna = 88904
+    let valerian = 89134
 })
 ```
 
@@ -61,8 +61,8 @@ Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("vaha", function () {
-    let spravna = 88680
-    let valerian = 88910
+    let spravna = 88904
+    let valerian = 89134
     let hledana = valerian - spravna
 })
 ```
@@ -75,8 +75,8 @@ Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("vaha", function () {
-    let spravna = 88680
-    let valerian = 88910
+    let spravna = 88904
+    let valerian = 89134
     let hledana = valerian - spravna
     let vahy = [56, 230, 16, 120]
 })
@@ -90,8 +90,8 @@ Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("vaha", function () {
-    let spravna = 88680
-    let valerian = 88910
+    let spravna = 88904
+    let valerian = 89134
     let hledana = valerian - spravna
     let vahy = [56, 230, 16, 120]
     for (let index = 0; index < 4; index++) {
@@ -101,19 +101,19 @@ player.onChat("vaha", function () {
 
 ## Krok 6 z 6
 
-Do cyklu „když“ s podmínkou „**vahy** prvek **index**“ **= hledana**. Dovnitř „umísti **Ruditový blok**“ na **svět 260 + index × 2, -60, -4**.
+Do cyklu „když“ s podmínkou „**vahy** prvek **index**“ **= hledana**. Dovnitř „umísti **Ruditový blok**“ na **svět 228 + index × 2, -60, -4**.
 
 Obrázek programu: žárovka 💡
 
 ```blocks
 player.onChat("vaha", function () {
-    let spravna = 88680
-    let valerian = 88910
+    let spravna = 88904
+    let valerian = 89134
     let hledana = valerian - spravna
     let vahy = [56, 230, 16, 120]
     for (let index = 0; index <= 3; index++) {
         if (vahy[index] == hledana) {
-            blocks.place(REDSTONE_BLOCK, world(260 + index * 2, -60, -4))
+            blocks.place(REDSTONE_BLOCK, world(228 + index * 2, -60, -4))
         }
     }
 })
@@ -125,13 +125,13 @@ Klikni na žárovku 💡: takhle vypadá hotový program. Porovnej ho se svým a
 
 ```blocks
 player.onChat("vaha", function () {
-    let spravna = 88680
-    let valerian = 88910
+    let spravna = 88904
+    let valerian = 89134
     let hledana = valerian - spravna
     let vahy = [56, 230, 16, 120]
     for (let index = 0; index <= 3; index++) {
         if (vahy[index] == hledana) {
-            blocks.place(REDSTONE_BLOCK, world(260 + index * 2, -60, -4))
+            blocks.place(REDSTONE_BLOCK, world(228 + index * 2, -60, -4))
         }
     }
 })
